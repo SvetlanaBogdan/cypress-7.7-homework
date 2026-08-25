@@ -1,0 +1,16 @@
+{
+  "mainPage": {
+    "datePanel": ".page-nav",
+    "movies": ".movie"
+  },
+  "login": {
+    "email": "input[name='email']",
+    "password": "input[name='password']",
+    "adminTitle": ".conf-step__title"
+  },
+  "booking": {
+    "movieTime": ".movie-seances__time",
+    "disabledMovieTime": ".acceptin-button-disabled",
+    "seat": ".buying-scheme__chair_standart"
+  }
+}
