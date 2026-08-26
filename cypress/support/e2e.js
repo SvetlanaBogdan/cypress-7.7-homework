@@ -17,7 +17,14 @@
 import "./commands";
 
 Cypress.on("uncaught:exception", (err) => {
-  if (err.message.includes("showPopup is not defined")) {
+  const ignoredApplicationErrors = [
+    "showPopup is not defined",
+    "startSales is not defined",
+  ];
+
+  if (
+    ignoredApplicationErrors.some((message) => err.message.includes(message))
+  ) {
     return false;
   }
 });

@@ -1,5 +1,4 @@
-const selectors = require("../fixtures/selectors.json");
-
+const selectors = require("../../fixtures/selectors.json");
 describe("Бронирование билета", () => {
   beforeEach(() => {
     cy.visit("/");

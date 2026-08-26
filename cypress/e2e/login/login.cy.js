@@ -1,5 +1,5 @@
-const login = require("../fixtures/login.json");
-const selectors = require("../fixtures/selectors.json");
+const login = require("../../fixtures/login.json");
+const selectors = require("../../fixtures/selectors.json");
 
 describe("Авторизация в админке", () => {
   beforeEach(() => {
